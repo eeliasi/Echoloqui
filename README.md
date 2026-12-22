@@ -11,7 +11,7 @@
   <a href="#install-on-mac"><img alt="macOS 13+ | Intel and Apple Silicon" src="https://img.shields.io/badge/macOS-13%2B%20%7C%20Intel%20%2B%20Apple%20Silicon-8B381D?logo=apple&logoColor=white"></a>
   <a href="#install-on-windows"><img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-8B381D?logo=windows&logoColor=white"></a>
   <a href="#setting-up-your-api-accounts"><img alt="5 cloud providers" src="https://img.shields.io/badge/cloud-5%20providers-B95A36"></a>
-  <a href="https://github.com/Kryoni/Echoloqui/releases/tag/v2.4.1"><img alt="Version 2.4.1" src="https://img.shields.io/badge/version-2.4.1-F5B648"></a>
+  <a href="https://github.com/ethaneliasi/Echoloqui/releases/tag/v2.4.1"><img alt="Version 2.4.1" src="https://img.shields.io/badge/version-2.4.1-F5B648"></a>
 </p>
 
 <p align="center">
@@ -41,10 +41,10 @@ Download an official release from this repository.
 
 | Platform | Version | File | Requirements |
 | --- | --- | --- | --- |
-| **Mac** | 2.4.0 | [Echoloqui-macOS.zip](https://github.com/Kryoni/Echoloqui/releases/download/v2.4.1/Echoloqui-macOS.zip) (337 KB) | macOS 13+, Intel or Apple Silicon |
-| **Windows** | 2.4.1 | [Echoloqui.exe](https://github.com/Kryoni/Echoloqui/releases/download/v2.4.1/Echoloqui.exe) (166 MB) | Windows x64 |
+| **Mac** | 2.4.0 | [Echoloqui-macOS.zip](https://github.com/ethaneliasi/Echoloqui/releases/download/v2.4.1/Echoloqui-macOS.zip) (337 KB) | macOS 13+, Intel or Apple Silicon |
+| **Windows** | 2.4.1 | [Echoloqui.exe](https://github.com/ethaneliasi/Echoloqui/releases/download/v2.4.1/Echoloqui.exe) (166 MB) | Windows x64 |
 
-[View all releases](https://github.com/Kryoni/Echoloqui/releases)
+[View all releases](https://github.com/ethaneliasi/Echoloqui/releases)
 
 You'll need an internet connection and at least one supported API account. The Mac build compiled and its signature was verified on a macOS runner. Its microphone and hotkey behavior still needs testing on a physical Mac.
 
@@ -145,7 +145,7 @@ Echoloqui uses [NAudio](https://github.com/naudio/NAudio) and .NET on Windows, p
 
 ## Reporting problems
 
-[Open an issue](https://github.com/Kryoni/Echoloqui/issues) with your platform, version, selected provider, and what happened. Include the non-sensitive text from **Last error** if available.
+[Open an issue](https://github.com/ethaneliasi/Echoloqui/issues) with your platform, version, selected provider, and what happened. Include the non-sensitive text from **Last error** if available.
 
 ## Release history
 
@@ -165,6 +165,7 @@ Echoloqui uses [NAudio](https://github.com/naudio/NAudio) and .NET on Windows, p
 Echoloqui is free proprietary software. See [software license](LICENSE.md), [third-party notices](THIRD-PARTY-NOTICES.md), and [privacy information](PRIVACY.md).
 
 For the original local-model edition, see the [Echoloqui 1.0 offline README](OFFLINE-README.md).
+
 
 
 
