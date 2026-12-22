@@ -41,8 +41,7 @@ Download an official release from this repository.
 
 | Platform | Version | File | Requirements |
 | --- | --- | --- | --- |
-| **Mac** | 2.4.1 | Public cloud release with Windows runtime terms and first-run agreement |
-| 2.4.0 | [Echoloqui-macOS.zip](https://github.com/Kryoni/Echoloqui/releases/download/v2.4.1/Echoloqui-macOS.zip) (337 KB) | macOS 13+, Intel or Apple Silicon |
+| **Mac** | 2.4.0 | [Echoloqui-macOS.zip](https://github.com/Kryoni/Echoloqui/releases/download/v2.4.1/Echoloqui-macOS.zip) (337 KB) | macOS 13+, Intel or Apple Silicon |
 | **Windows** | 2.4.1 | [Echoloqui.exe](https://github.com/Kryoni/Echoloqui/releases/download/v2.4.1/Echoloqui.exe) (166 MB) | Windows x64 |
 
 [View all releases](https://github.com/Kryoni/Echoloqui/releases)
@@ -166,6 +165,7 @@ Echoloqui uses [NAudio](https://github.com/naudio/NAudio) and .NET on Windows, p
 Echoloqui is free proprietary software. See [software license](LICENSE.md), [third-party notices](THIRD-PARTY-NOTICES.md), and [privacy information](PRIVACY.md).
 
 For the original local-model edition, see the [Echoloqui 1.0 offline README](OFFLINE-README.md).
+
 
 
 
